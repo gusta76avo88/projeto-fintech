@@ -1,0 +1,71 @@
+body {
+    background-color: #0f1412;
+    color: white;
+    font-family: "Inter", sans-serif;
+}
+
+/* Header */
+.page-title {
+    font-weight: 600;
+    color: #ffffff;
+}
+
+/* Perfil */
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #ffffff22;
+}
+
+.username {
+    font-weight: 600;
+}
+
+.email {
+    color: #999;
+}
+
+/* Seções */
+.section-title {
+    color: #d0d0d0;
+    font-size: 14px;
+    margin-left: 4px;
+}
+
+/* Lista */
+.list-item {
+    background-color: #151b18;
+    padding: 14px 18px;
+    border-bottom: 1px solid #1f2824;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.list-item:hover {
+    background-color: #1d2622;
+}
+
+/* Navbar inferior */
+.bottom-nav {
+    background-color: #151b18;
+    border-top: 1px solid #222;
+}
+
+.nav-item i {
+    font-size: 20px;
+    color: #bbbbbb;
+}
+
+.nav-item p {
+    font-size: 12px;
+    margin-top: 2px;
+    color: #bbbbbb;
+}
+
+.active-nav i,
+.active-nav p {
+    color: white !important;
+    font-weight: 600;
+}
